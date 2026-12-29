@@ -1,0 +1,22 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Gira IoT V3 Configuration",
+        "description": "Connect to your Gira IoT device",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "ssl": "Use SSL/TLS",
+          "username": "Username",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to Gira device",
+      "invalid_auth": "Invalid credentials",
+      "unknown": "Unknown error occurred"
+    }
+  }
+}

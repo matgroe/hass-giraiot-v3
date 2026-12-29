@@ -1,0 +1,10 @@
+{
+  "domain": "gira_iot_v3",
+  "name": "Gira IoT V3",
+  "codeowners": ["@matthias-groger"],
+  "config_flow": true,
+  "documentation": "https://github.com/matthias-groger/gira-iot-v3",
+  "requirements": ["aiohttp"],
+  "version": "0.0.1",
+  "homeassistant": "2024.1.0"
+}
